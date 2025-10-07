@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Thank you, {{ appointment.patient_name }}!</h3>
+<p>Your appointment with Dr. {{ appointment.doctor }} on {{ appointment.appointment_time.strftime('%Y-%m-%d %H:%M') }} has been booked.</p>
+{% endblock %}
